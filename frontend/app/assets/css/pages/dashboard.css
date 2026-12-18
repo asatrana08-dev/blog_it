@@ -1,0 +1,161 @@
+/* svodka */
+
+.dashboard-page {
+  padding: 70px 0 100px;
+}
+
+.dashboard-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.dashboard-label {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  background: #fff0e6;
+  color: #ff6900;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.dashboard-heading h1 {
+  margin: 0;
+  font-size: 46px;
+  letter-spacing: -2px;
+}
+
+.dashboard-heading p {
+  margin-top: 12px;
+  color: #727272;
+}
+
+.dashboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dashboard-post {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 28px;
+  border: 1px solid #eeeeee;
+  border-radius: 16px;
+  background: white;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.dashboard-post:hover {
+  border-color: #ffcfad;
+  box-shadow: 0 8px 25px rgba(30, 30, 30, 0.04);
+}
+
+.dashboard-post-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.dashboard-post-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-status {
+  color: #25834a;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.post-status.draft {
+  color: #999999;
+}
+
+.dashboard-post h2 {
+  margin: 15px 0 8px;
+  font-size: 23px;
+}
+
+.dashboard-post p {
+  margin: 0;
+  color: #727272;
+  line-height: 1.5;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-button,
+.delete-button {
+  padding: 11px 15px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.edit-button {
+  background: #fff0e6;
+  color: #ff6900;
+}
+
+.edit-button:hover {
+  background: #ffe2cc;
+}
+
+.delete-button {
+  border: none;
+  background: #fff0f0;
+  color: #d93025;
+}
+
+.delete-button:hover {
+  background: #ffe0e0;
+}
+
+.delete-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dashboard-logout {
+  border: none;
+  background: transparent;
+  color: #727272;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dashboard-logout:hover {
+  color: #ff6900;
+}
+
+@media (max-width: 800px) {
+  .dashboard-heading,
+  .dashboard-post {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dashboard-heading h1 {
+    font-size: 36px;
+  }
+
+  .dashboard-actions {
+    flex-wrap: wrap;
+  }
+}
+
+
+

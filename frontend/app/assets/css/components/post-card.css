@@ -1,0 +1,80 @@
+/* =========================
+   POST CARD
+========================= */
+
+.post-card {
+  overflow: hidden;
+  border: 1px solid #eeeeee;
+  border-radius: 18px;
+  background: #ffffff;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 35px rgba(30, 30, 30, 0.07);
+}
+
+.post-image {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.post-content {
+  padding: 26px;
+}
+
+.post-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #999;
+  font-size: 13px;
+}
+
+.category {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #fff0e6;
+  color: #ff6900;
+  font-weight: 700;
+}
+
+.post-card h2 {
+  margin: 20px 0 10px;
+  font-size: 25px;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.post-card p {
+  color: #727272;
+  line-height: 1.6;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.tags span {
+  color: #999;
+  font-size: 13px;
+}
+
+.read-more {
+  color: #ff6900;
+  font-weight: 700;
+}
+
+.read-more:hover {
+  color: #e85f00;
+}
+

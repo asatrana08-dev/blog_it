@@ -1,0 +1,15 @@
+/* =========================
+   STATUS
+========================= */
+
+.status {
+  padding: 30px;
+  border-radius: 14px;
+  background: #f7f7f7;
+  color: #727272;
+}
+
+.error {
+  color: #b42318;
+}
+

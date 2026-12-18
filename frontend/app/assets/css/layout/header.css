@@ -1,0 +1,38 @@
+/* =========================
+   HEADER
+========================= */
+
+.header {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.logo-dot {
+  color: #ff6900;
+}
+
+.header nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.header nav a {
+  color: #5f6063;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.header nav a:hover {
+  color: #ff6900;
+}
+

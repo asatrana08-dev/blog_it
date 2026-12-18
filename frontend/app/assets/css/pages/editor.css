@@ -1,0 +1,109 @@
+/* ARTICLE EDITOR */
+
+.editor-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 0 100px;
+}
+
+.editor-page h1 {
+  margin: 30px 0 10px;
+  font-size: 42px;
+  letter-spacing: -1.5px;
+}
+
+.editor-description {
+  margin-bottom: 35px;
+  color: #727272;
+}
+
+.post-form {
+  padding: 35px;
+  border: 1px solid #eeeeee;
+  border-radius: 18px;
+  background: white;
+}
+
+.post-form textarea,
+.post-form select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  background: white;
+  font: inherit;
+  outline: none;
+  resize: vertical;
+}
+
+.post-form textarea:focus,
+.post-form select:focus {
+  border-color: #ff6900;
+  box-shadow: 0 0 0 3px #fff0e6;
+}
+
+.form-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tag-checkbox {
+  display: flex !important;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  border: 1px solid #eeeeee;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.tag-checkbox input,
+.publish-checkbox input {
+  accent-color: #ff6900;
+}
+
+.publish-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 25px 0;
+  font-weight: 700;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.form-submit {
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.form-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-cancel {
+  color: #727272;
+  font-weight: 600;
+}
+
+.form-cancel:hover {
+  color: #ff6900;
+}
+
+@media (max-width: 600px) {
+  .post-form {
+    padding: 20px;
+  }
+
+  .editor-page h1 {
+    font-size: 32px;
+  }
+}

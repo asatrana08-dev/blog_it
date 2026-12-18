@@ -1,0 +1,44 @@
+/* =========================
+   ARTICLES
+========================= */
+
+.articles {
+  padding: 90px 0;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 38px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 38px;
+  letter-spacing: -1.5px;
+}
+
+.section-heading p {
+  margin: 0;
+  color: #888;
+  font-size: 14px;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.posts-area {
+  min-height: 450px;
+}
+
+.posts-grid {
+  transition: opacity 0.2s;
+}
+
+.posts-loading {
+  opacity: 0.5;
+}
+

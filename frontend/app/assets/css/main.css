@@ -1,0 +1,17 @@
+/* DevSpace CSS entry point. Keep imports in this order to preserve cascade. */
+@import "./base/global.css";
+@import "./layout/header.css";
+@import "./pages/home.css";
+@import "./components/articles.css";
+@import "./components/post-card.css";
+@import "./components/status.css";
+@import "./layout/footer.css";
+@import "./pages/home-responsive.css";
+@import "./pages/article.css";
+@import "./pages/about.css";
+@import "./pages/filters.css";
+@import "./pages/dashboard.css";
+@import "./pages/auth.css";
+@import "./pages/editor.css";
+@import './components/carousel.css';
+@import './components/pagination.css';
