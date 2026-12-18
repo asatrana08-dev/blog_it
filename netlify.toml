@@ -1,0 +1,13 @@
+# The deployable site is the Nuxt 4 app in frontend/ (npm, package-lock.json).
+# Nuxt detects Netlify during the build and uses its Netlify preset: static
+# assets go to frontend/dist and server-rendered routes become a Netlify Function.
+[build]
+  base = "frontend"
+  # Install dependencies explicitly so the build also works where the
+  # automatic install step doesn't run (e.g. CLI builds).
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Nuxt 4.7 requires Node ^22.22.3 or ^24.15.0
+  NODE_VERSION = "24"
